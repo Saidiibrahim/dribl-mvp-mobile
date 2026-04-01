@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "RefZone",
+    "slug": "refzone-mobile-mvp",
+    "scheme": "refzone",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.openai.refzone"
+    },
+    "android": {
+      "package": "com.openai.refzone"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

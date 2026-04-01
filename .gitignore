@@ -1,0 +1,7 @@
+node_modules
+.expo
+.env
+supabase/.env.local
+.DS_Store
+dist
+coverage
